@@ -1,52 +1,310 @@
-<!doctype html>
-<html lang="zh-CN">
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>临析 ClinSift · 隐私政策</title>
-  <style>body{max-width:780px;margin:48px auto;padding:0 22px;font:17px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#222}h1,h2{color:#9f1d35}a{color:#9f1d35}.lead{padding:16px 20px;border-left:4px solid #9f1d35;background:#fcfaf8}</style>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>临析 ClinSift · Privacy Policy</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
 </head>
 <body>
-  <p><a href="index.html">← 返回首页</a></p>
-  <h1>临析 ClinSift 隐私政策</h1>
-  <p>最后更新：2026 年 10 月 2 日</p>
-  <p class="lead"><strong>概括：</strong>临析的开发者不收集你的数据。App 没有开发者运营的服务端或账号体系，不接入分析或广告工具；你录入的数据默认仅保存在设备本地。</p>
-  <h2>我们收集什么</h2>
-  <p><strong>不收集。</strong>研究项目、变量字典、病例数据、图表样式和界面偏好保存在设备的 App 沙盒中。</p>
-  <h2>你录入的临床研究数据</h2>
-  <ul>
-    <li>研究数据保存在设备本地数据库中。</li>
-    <li>可选填写的患者姓名与住院号仅存在本机，并按设计排除于 CSV、Word 表格和研究包导出之外。</li>
-    <li>你选择的病历截图或检验单照片保存在本地，不会自动上传。</li>
-    <li>卸载 App 会删除这些本地数据，开发者无法恢复。请自行做好导出备份。</li>
-  </ul>
-  <h2>本地文字识别</h2>
-  <p>默认使用 Apple 的设备端 Vision 框架进行文字识别，整个过程在本机完成。</p>
-  <h2>版本与第三方 AI</h2>
-  <p>1.1 及后续版本已移除第三方 AI 接入，文字识别与统计分析在设备本地完成。以下说明仅适用于仍在使用 1.0 的用户。</p>
-  <p>AI 增强默认关闭。只有当你主动开启、自行配置第三方模型服务和 API Key，并明确选择内容后，相关图像或文本才会直接发送给你所配置的第三方厂商。数据处理受该厂商的隐私政策约束。我们不代理、留存或查看这些请求；API Key 保存在设备 Keychain 中。发送前请遮挡患者身份信息。</p>
-  <h2>Pro 内购与订阅</h2>
-  <p>Pro 通过 Apple 的 App 内购买提供。Apple 处理付款与订阅；开发者不获取银行卡、支付密码或研究数据。App 在本机通过 StoreKit 验证交易、到期与退款状态，并保存必要的权益缓存和免费体验次数。恢复购买通过 Apple 账户完成，不需要建立临析账户。</p>
-  <h2>我们不做的事</h2>
-  <ul><li>不使用第三方分析、崩溃统计或广告 SDK。</li><li>不追踪用户。</li><li>不出售、共享或交换用户数据。</li></ul>
-  <h2>合规责任与医疗免责</h2>
-  <p>使用者应遵守所在机构和地区的数据安全、伦理审查与患者隐私要求。临析用于研究数据管理和统计探索，不生成医嘱、处方、诊断或治疗建议，不是医疗器械。重要统计结果应在 R、SPSS 或 SAS 中复核。</p>
-  <h2>儿童</h2>
-  <p>本 App 面向临床研究专业人员，不面向儿童，不会有意收集任何人的信息。</p>
-  <h2>政策变更与联系</h2>
-  <p>若政策发生实质性变更，我们会在 App 更新说明与本页标注日期。如有问题，请通过<a href="support.html">技术支持页</a>联系我们。</p>
-
-  <hr>
-  <h1 lang="en">ClinSift Privacy Policy</h1>
-  <p lang="en">Last updated: October 2, 2026</p>
-  <div lang="en">
-    <p><strong>Summary:</strong> The developer of ClinSift collects no data. The app has no developer-operated server or account system and uses no analytics or advertising SDKs. Data entered by users stays on the device by default.</p>
-    <h2>Local data</h2><p>Studies, variable dictionaries, case records, images, chart settings, and preferences are stored in the app sandbox. Optional patient names and hospital numbers are local-only and excluded from exports by design. Deleting the app deletes local data; the developer cannot recover it.</p>
-    <h2>Text recognition</h2><p>Default OCR uses Apple's on-device Vision framework.</p>
-    <h2>Versions and third-party AI</h2><p>Version 1.1 and later remove third-party AI integration. OCR and statistical analysis run on the device. The following applies only to users who continue to use version 1.0.</p><p>This feature is off by default. If a user enables it, configures a third-party provider and API key, and selects content, that content is sent directly to the chosen provider and is governed by that provider's privacy policy. We do not proxy, retain, or view these requests. Users should redact patient identifiers before sending content.</p>
-    <h2>Pro purchases and subscriptions</h2><p>Apple processes in-app payments and subscriptions. The developer does not receive payment credentials or research data. The app uses StoreKit on the device to verify transactions, expiry and refunds, and locally stores entitlement caches and free-trial export counts. Purchases are restored through the Apple account.</p><h2>No tracking or advertising</h2><p>We use no analytics, crash-reporting, advertising, or tracking SDKs and do not sell or share user data.</p>
-    <h2>Compliance and medical disclaimer</h2><p>Users remain responsible for institutional, legal, ethical, and privacy compliance. ClinSift supports research data management and exploratory statistics; it does not provide diagnoses or treatment recommendations and is not a medical device.</p>
-    <h2>Contact</h2><p>For questions, use the <a href="support.html">support page</a>.</p>
-  </div>
+<h1 id="临析-clinsift-隐私政策--privacy-policy">临析 ClinSift 隐私政策 ·
+Privacy Policy</h1>
+<p>最后更新:2026 年 12 月　　Last updated: December 2026</p>
+<hr />
+<h2 id="中文">中文</h2>
+<h3 id="一句话概括">一句话概括</h3>
+<p>临析不收集你的任何数据。App
+没有服务端,不设账号,不接任何分析或广告工具;你录入的临床数据只保存在这台设备上。</p>
+<h3 id="我们收集什么">我们收集什么</h3>
+<p><strong>不收集。</strong>
+我们没有服务器可以接收数据,也没有账号体系可以关联到你。App
+内的所有内容——研究项目、变量字典、病例数据、图表样式、界面偏好——都写在本设备的应用沙盒里,由
+iOS 系统隔离保护。</p>
+<h3 id="你录入的临床数据">你录入的临床数据</h3>
+<ul>
+<li>研究数据(数值、分类取值、日期等)存储在设备本地数据库中。</li>
+<li><strong>可选填写的患者姓名与住院号只存在本机,永不离开设备。</strong>
+它们在设计上被排除于所有导出功能之外:导出的 CSV、Word
+表格与研究包只包含研究序号(如 S-001),不含任何身份信息。</li>
+<li>你选取的病历截图或检验单照片保存在设备本地,作为数据溯源的证据保留;它们同样不会自动上传到任何地方。</li>
+<li>卸载 App 会连同这些数据一起删除。<strong>我们无法为你恢复。</strong>
+请自行做好导出备份。</li>
+</ul>
+<h3 id="文字识别在哪里进行">文字识别在哪里进行</h3>
+<p>使用 Apple 提供的设备端 Vision
+框架进行文字识别,<strong>整个过程在本机完成,不联网</strong>。</p>
+<h3 id="网络请求">网络请求</h3>
+<p>除 App Store 内购(由 Apple 处理)外,App
+不发起任何网络请求。临床数据不会同步到 iCloud 或任何其他位置。</p>
+<h3 id="会员在多台设备上使用">会员在多台设备上使用</h3>
+<p>临析 Pro 的订阅或买断由 App Store 记在你的 Apple ID 上。iPhone 与
+iPad 登录同一个 Apple ID 即可共用会员,无需注册账号;我们不接触你的 Apple
+ID 信息。会员互通不会带上任何临床数据,每台设备上的研究数据各自独立。</p>
+<h3 id="我们不做的事">我们不做的事</h3>
+<ul>
+<li>不使用任何第三方分析、崩溃统计或广告 SDK;</li>
+<li>不进行任何形式的用户追踪,不接入 App Tracking Transparency
+相关能力;</li>
+<li>不出售、不共享、不交换任何数据——因为我们手上没有任何数据。</li>
+</ul>
+<h3 id="你的合规责任">你的合规责任</h3>
+<p>临析是一个工具,使用者是你。将 App
+用于真实患者资料时,请自行遵守所在机构与地区的法规要求,包括但不限于取得必要的伦理审批、遵守患者隐私保护规定、对外分享数据前完成脱敏。</p>
+<h3 id="医疗免责">医疗免责</h3>
+<p>临析用于临床研究数据的采集、整理与统计探索,<strong>不生成医嘱、处方、诊断或治疗建议,不是医疗器械</strong>。App
+内的参考范围仅用于标红提示,从不参与统计计算。统计结果属探索性质,关键结论请在
+R / SPSS / SAS 中复核后再用于发表。</p>
+<h3 id="儿童">儿童</h3>
+<p>本 App 面向临床研究专业人员,不面向儿童,不会有意收集任何人的信息。</p>
+<h3 id="变更">变更</h3>
+<p>若本政策发生实质性变更,我们会在 App
+更新说明与本页面中标注更新日期。</p>
+<h3 id="联系">联系</h3>
+<p>如对本政策有疑问,请通过 App Store 的开发者联系方式与我们联系。</p>
+<hr />
+<h2 id="english">English</h2>
+<h3 id="in-one-sentence">In one sentence</h3>
+<p>ClinSift collects no data. The app has no server, no user accounts,
+and no analytics or advertising SDKs; the clinical data you enter stays
+on your device.</p>
+<h3 id="what-we-collect">What we collect</h3>
+<p><strong>Nothing.</strong> We have no server that could receive data
+and no account system that could identify you. Everything in the app —
+studies, variable dictionaries, case records, chart styles, preferences
+— is written to this device's application sandbox, isolated by iOS.</p>
+<h3 id="the-clinical-data-you-enter">The clinical data you enter</h3>
+<ul>
+<li>Research data (numeric values, categories, dates) is stored in a
+local database on the device.</li>
+<li><strong>Optional patient names and hospital numbers are stored only
+on this device and never leave it.</strong> They are excluded by design
+from every export: exported CSV files, Word tables, and research
+packages contain only the study serial number (e.g. S-001) and no
+identifying information.</li>
+<li>Screenshots or photographs of records that you select are stored
+locally as provenance evidence for the data. They are likewise never
+uploaded automatically.</li>
+<li>Deleting the app deletes this data with it. <strong>We cannot
+recover it for you.</strong> Please maintain your own exported
+backups.</li>
+</ul>
+<h3 id="where-text-recognition-happens">Where text recognition
+happens</h3>
+<p>Text recognition uses Apple's on-device Vision framework. <strong>The
+entire process runs locally with no network access.</strong></p>
+<h3 id="network-requests">Network requests</h3>
+<p>Apart from App Store in-app purchases (handled by Apple), the app
+makes no network requests. Clinical data is never synced to iCloud or
+anywhere else.</p>
+<h3 id="using-your-membership-on-several-devices">Using your membership
+on several devices</h3>
+<p>A ClinSift Pro subscription or lifetime purchase is recorded by the
+App Store against your Apple ID. An iPhone and iPad signed in to the
+same Apple ID share the membership with no account to create; we never
+see your Apple ID details. Sharing the membership carries no clinical
+data: the research data on each device stays separate.</p>
+<h3 id="what-we-do-not-do">What we do not do</h3>
+<ul>
+<li>We use no third-party analytics, crash-reporting, or advertising
+SDKs;</li>
+<li>We do not track users in any form and do not use App Tracking
+Transparency;</li>
+<li>We do not sell, share, or trade any data — because we hold
+none.</li>
+</ul>
+<h3 id="your-compliance-responsibility">Your compliance
+responsibility</h3>
+<p>ClinSift is a tool; you are the operator. When using it with real
+patient records, you remain responsible for complying with your
+institution's and jurisdiction's requirements, including obtaining any
+necessary ethics approval, observing patient-privacy regulations, and
+de-identifying data before sharing it.</p>
+<h3 id="medical-disclaimer">Medical disclaimer</h3>
+<p>ClinSift is intended for the collection, organisation, and
+exploratory statistical analysis of clinical research data. <strong>It
+does not generate medical orders, prescriptions, diagnoses, or treatment
+recommendations, and it is not a medical device.</strong> Reference
+ranges shown in the app serve only to flag out-of-range values visually
+and are never used in any statistical computation. Statistical output is
+exploratory; key results should be re-verified in R / SPSS / SAS before
+publication.</p>
+<h3 id="children">Children</h3>
+<p>This app is intended for clinical research professionals, not for
+children, and does not knowingly collect information from anyone.</p>
+<h3 id="changes">Changes</h3>
+<p>If this policy changes materially, we will note the revised date in
+the app's release notes and on this page.</p>
+<h3 id="contact">Contact</h3>
+<p>For questions about this policy, please use the developer contact
+information listed on the App Store.</p>
 </body>
 </html>
